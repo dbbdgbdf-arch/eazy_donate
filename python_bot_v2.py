@@ -48,7 +48,7 @@ REQUIRED_CHANNELS = [
 ADMIN_ID = 9272769371
 ADMIN_IDS = [ADMIN_ID]  # можно добавить других админов: [9272769371, 111111111]
 CARD_NUMBER = "5614 6812 8429 4950"
-CARD_NUMBER
+CARD_HOLDER = "A SH Uzcard"
 
 REF_BONUS = 1000          # бонус пригласившему после первого пополнения друга
 MIN_TOPUP = 1000          # минимальная сумма пополнения по чеку
@@ -902,7 +902,7 @@ async def show_card_instruction(message_or_cb, state: FSMContext, amount: int):
     await state.update_data(topup_amount=amount)
     await state.set_state(TopupState.waiting_receipt)
 
-    text = tr(uid, "card_instruction", amount=format_sum(amount), card=CARD_NUMBER HOLDER=CARD_NUMBER
+    text = tr(uid, "card_instruction", amount=format_sum(amount), card=CARD_NUMBER, holder=CARD_HOLDER)
     if isinstance(message_or_cb, types.CallbackQuery):
         await message_or_cb.message.answer(text, reply_markup=cancel_menu(uid))
         await message_or_cb.answer()
