@@ -902,7 +902,7 @@ async def show_card_instruction(message_or_cb, state: FSMContext, amount: int):
     await state.update_data(topup_amount=amount)
     await state.set_state(TopupState.waiting_receipt)
 
-    text = tr(uid, "card_instruction", amount=format_sum(amount), card=CARD_NUMBER
+    text = tr(uid, "card_instruction", amount=format_sum(amount), card=CARD_NUMBER,HOLDER=CARD_NUMBER
     if isinstance(message_or_cb, types.CallbackQuery):
         await message_or_cb.message.answer(text, reply_markup=cancel_menu(uid))
         await message_or_cb.answer()
