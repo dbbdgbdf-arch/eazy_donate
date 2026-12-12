@@ -29,7 +29,7 @@ from aiogram.types import (
 )
 
 # ───────────────────────── НАСТРОЙКИ ─────────────────────────
-TOKEN = os.getenv("BOT_TOKEN", "9073547716:AAE_U008uwX5K2MdaFOCQqfV8G71lH2fiiY")
+TOKEN = os.getenv("BOT_TOKEN", "9073547716:AAHoTnK2frDkUjTlQBlDw1vg_Znnd1-Ch1Y")
 
 # Обязательные каналы и группы (бот должен быть администратором в каждом из них)
 REQUIRED_CHANNELS = [
