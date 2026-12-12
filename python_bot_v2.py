@@ -483,7 +483,7 @@ TEXTS = {
         "uz": "Iltimos, aynan chekning skrinshoti / rasmini yuboring (yoki «Bekor qilish»).",
     },
     "receipt_dup": {
-        "ru": "❌ Этот чек уже был использован. Отправь актуальный чек или напиши в поддержку.",
+        "ru": "❌ Этот чеk уже был использован. Отправь актуальный чек или напиши в поддержку.",
         "uz": "❌ Bu chek allaqachon ishlatilgan. Yangi chek yuboring yoki yordamga yozing.",
     },
     "rate_limit": {
